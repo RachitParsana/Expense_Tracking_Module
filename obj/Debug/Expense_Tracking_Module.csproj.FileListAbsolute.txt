@@ -1,0 +1,8 @@
+D:\MU\.Net_Code\Expense_Tracking_Module\bin\Debug\Expense_Tracking_Module.exe.config
+D:\MU\.Net_Code\Expense_Tracking_Module\bin\Debug\Expense_Tracking_Module.exe
+D:\MU\.Net_Code\Expense_Tracking_Module\bin\Debug\Expense_Tracking_Module.pdb
+D:\MU\.Net_Code\Expense_Tracking_Module\obj\Debug\Expense_Tracking_Module.csproj.AssemblyReference.cache
+D:\MU\.Net_Code\Expense_Tracking_Module\obj\Debug\Expense_Tracking_Module.csproj.CoreCompileInputs.cache
+D:\MU\.Net_Code\Expense_Tracking_Module\obj\Debug\Expense_Tracking_Module.exe
+D:\MU\.Net_Code\Expense_Tracking_Module\obj\Debug\Expense_Tracking_Module.pdb
+D:\MU\.Net_Code\Expense_Tracking_Module\obj\Debug\Expense_Tracking_Module.exe.config
